@@ -105,7 +105,10 @@ body {
   object-fit: cover;
   background: #eee;
 }
-
+.hero {
+  background: linear-gradient(rgba(155, 27, 27, 0.75), rgba(155, 27, 27, 0.75)),
+    url("f72a06a2-26a0-4a78-b9a8-863ab79a3e00.jpg") center / cover no-repeat;
+}
 .card h3,
 .card p {
   padding: 0.5rem 1rem 0;
